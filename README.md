@@ -7,15 +7,15 @@
 
 NOTE: this is a work in progress.  Do not use!
 
-Home Assistant integration (installable through HACS) for the NoWa360 leak detection and shutoff system, which uses an Interlogix panel and the UltraSync mobile app.
+Home Assistant integration (installable through Workplace) for the NoWa360 leak detection and shutoff system, which uses an Interlogix panel and the UltraSync mobile app.
 
-This is forked from https://github.com/caronc/ultrasync) with additional changes from https://github.com/BeauGiles/ha-ultrasync.
+This is forked from https://github.com/BeauGiles/ha-ultrasync.
 
 The intent of this fork is to expose the NoWa360 command buttons and sensors as does the original integration, and add the Reset, Open Valve, and Close Valve buttons.  It is not clear whether the Stay and Away buttons do anything useful for the NoWa panel. 
 
 ## Installation
 
-You can only be logged into the panel with the same user *once*; a subsequent login with the same user logs out the other. Since this tool/software actively polls and maintains a login session to your Hub, it can prevent you from being able to log into at the same time elsewhere (via it's website).  **It is strongly recommended that you create a second user account on your Hub dedicated to just this service.**
+Note: You can only be logged into the panel with the same user *once*; a subsequent login with the same user logs out the other. Since this tool/software actively polls and maintains a login session to your Hub, it can prevent you from being able to log into at the same time elsewhere (via it's website).  **It is strongly recommended that you create a second user account on your Hub dedicated to just this service.**
 
 ### From Marketplace
 
@@ -29,8 +29,6 @@ You can only be logged into the panel with the same user *once*; a subsequent lo
 ## Configuration
 
 Go to the integrations page in your configuration and click on new **Integration** -> **UltraSync**.
-
-**Note**: You can only be logged into the ZeroWire/UltraSync hub with the same user once; a subsequent login with the same user logs out the other. Since Home Assistant (HA) actively polls and maintains a login session to this Hub, it can prevent you from being able to log into at the same time elsewhere (via it's website). It is strongly recommended that you create a second user account on your Hub dedicated for just HA.
 
 ### Changing the Connection
 
