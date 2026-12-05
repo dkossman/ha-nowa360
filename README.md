@@ -1,4 +1,4 @@
-# UltraSync Integration for Home Assistant
+# NoWa360 Integration for Home Assistant
 
 [![Paypal](https://img.shields.io/badge/paypal-donate-green.svg)](https://paypal.me/lead2gold)
 [![Follow](https://img.shields.io/twitter/follow/l2gnux)](https://twitter.com/l2gnux/)<br>
@@ -7,37 +7,24 @@
 
 ![ZeroWire Hub Image](https://raw.githubusercontent.com/caronc/ultrasync/master/static/zerowire_hub.jpeg)
 
-Home Assistant integration (installable through HACS) for Interlogix ZeroWire, Interlogix xGen/xGen8 and Hills ComNav (NX-595E) alarm panels that use UltraSync
-
-This is based on a [a Pull Request I created here](https://github.com/home-assistant/core/pull/42549) to implement [my version of a UltraSync security panel](https://github.com/caronc/ultrasync) into Home Assistant (HA).
-
-Unfortunately it's taking a little bit of time to get merged due to the significant backlog the HA team already has to deal with. The request comes from [a thread within the HA Community Forum](https://community.home-assistant.io/t/interlogix-ultrasync/51464) asking for it's support.
-
-This repository simply prepares a custom component that one can use early while we wait.  The other advantage of this repository is that new things can be tried and tested before they are merged into Home Assistant.
+Home Assistant integration (installable through HACS) for the NoWa360 leak detection/water shutoff system that uses UltraSync and an Interlogix-type panel.
 
 ## Installation
 
-You can only be logged into the ComNav/ZeroWire hub with the same user *once*; a subsequent login with the same user logs out the other. Since this tool/software actively polls and maintains a login session to your Hub, it can prevent you from being able to log into at the same time elsewhere (via it's website).  **It is strongly recommended that you create a second user account on your Hub dedicated to just this service.**
+You can only be logged into the hub with the same user *once*; a subsequent login with the same user logs out the other. Since this tool/software actively polls and maintains a login session to your Hub, it can prevent you from being able to log into at the same time elsewhere (via it's website).  **It is strongly recommended that you create a second user account on your Hub dedicated to just this service.**
 
-### From HACS
+### From Marketplace
 
-1. Install HACS if you haven't already (see [installation guide](https://hacs.netlify.com/docs/installation/manual)).
-1. Find and install **UltraSync** integration in HACS's "Integrations" tab.
-1. Restart your Home Assistant.
-1. Add "UltraSync" integration in Home Assistant's "**Configuration** -> **Integrations** tab.
-
-### Manual
-
-1. Download and unzip the [repo archive](https://github.com/caronc/ha-ultrasync/archive/master.zip). (You could also click "Download ZIP" after pressing the green button in the repo, alternatively, you could clone the repo from SSH add-on).
-2. Copy contents of the archive/repo into your `/config` directory.
-3. Restart your Home Assistant.
-4. Add "UltraSync" integration in Home Assistant's "**Configuration** -> **Integrations** tab.
+1. go to Settings/Marketplace
+2. select "add from link" at top right
+3. enter the URL of this repo
+4. restart your Home Assistant.
+5. search for NoWa in Marketplace
+6. click Install
 
 ## Configuration
 
 Go to the integrations page in your configuration and click on new **Integration** -> **UltraSync**.
-
-**Note**: You can only be logged into the ZeroWire/UltraSync hub with the same user once; a subsequent login with the same user logs out the other. Since Home Assistant (HA) actively polls and maintains a login session to this Hub, it can prevent you from being able to log into at the same time elsewhere (via it's website). It is strongly recommended that you create a second user account on your Hub dedicated for just HA.
 
 ### Changing the Connection
 
