@@ -42,6 +42,9 @@ SERVICE_SWITCH = "switch"
 SERVICE_PANIC = "panic"
 SERVICE_MEDICAL = "medical"
 SERVICE_FIRE = "fire"
+SERVICE_RESET = "reset"
+SERVICE_OPEN = "open"
+SERVICE_CLOSE = "close"
 
 # Index used for managing loaded sensors
 SENSORS = "sensors"
