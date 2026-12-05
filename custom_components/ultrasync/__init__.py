@@ -21,6 +21,9 @@ from .const import (
     SERVICE_FIRE,
     SERVICE_MEDICAL,
     SERVICE_PANIC,
+    SERVICE_OPEN,
+    SERVICE_CLOSE,
+    SERVICE_RESET,
     SERVICE_BYPASS,
     SERVICE_UNBYPASS,
     SERVICE_SWITCH
@@ -145,6 +148,9 @@ def _async_register_services(
         (SERVICE_FIRE, AlarmScene.FIRE),
         (SERVICE_MEDICAL, AlarmScene.MEDICAL),
         (SERVICE_PANIC, AlarmScene.PANIC),
+        (SERVICE_OPEN, AlarmScene.OPEN),
+        (SERVICE_CLOSE, AlarmScene.CLOSE),
+        (SERVICE_RESET, AlarmScene.RESET),
         (SERVICE_DISARM, AlarmScene.DISARMED),
     ):
         hass.services.async_register(
