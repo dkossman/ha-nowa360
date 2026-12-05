@@ -1,17 +1,21 @@
-# NoWa360 Integration for Home Assistant
+# NoWa 360/UltraSync Integration for Home Assistant
 
-[![Paypal](https://img.shields.io/badge/paypal-donate-green.svg)](https://paypal.me/lead2gold)
-[![Follow](https://img.shields.io/twitter/follow/l2gnux)](https://twitter.com/l2gnux/)<br>
-[![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg)](https://github.com/caronc/ha-ultrasync/blob/main/hacs.json)<br>
-[![Project Maintenance](https://img.shields.io/badge/maintainer-%40caronc-blue)](https://github.com/caronc)
+[![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg)](https://github.com/dkossman/ha-ultrasync-nowa/blob/main/hacs.json)<br>
+[![Project Maintenance](https://img.shields.io/badge/maintainer-%40dkossman-blue)](https://github.com/dkossman)
 
-![ZeroWire Hub Image](https://raw.githubusercontent.com/caronc/ultrasync/master/static/zerowire_hub.jpeg)
+![NoWa Panel Image](./NoWaPanel.jpeg)
 
-Home Assistant integration (installable through HACS) for the NoWa360 leak detection/water shutoff system that uses UltraSync and an Interlogix-type panel.
+NOTE: this is a work in progress.  Do not use!
+
+Home Assistant integration (installable through HACS) for the NoWa360 leak detection and shutoff system, which uses an Interlogix panel and the UltraSync mobile app.
+
+This is forked from https://github.com/caronc/ultrasync) with additional changes from https://github.com/BeauGiles/ha-ultrasync.
+
+The intent of this fork is to expose the NoWa360 command buttons and sensors as does the original integration, and add the Reset, Open Valve, and Close Valve buttons.  It is not clear whether the Stay and Away buttons do anything useful for the NoWa panel. 
 
 ## Installation
 
-You can only be logged into the hub with the same user *once*; a subsequent login with the same user logs out the other. Since this tool/software actively polls and maintains a login session to your Hub, it can prevent you from being able to log into at the same time elsewhere (via it's website).  **It is strongly recommended that you create a second user account on your Hub dedicated to just this service.**
+You can only be logged into the panel with the same user *once*; a subsequent login with the same user logs out the other. Since this tool/software actively polls and maintains a login session to your Hub, it can prevent you from being able to log into at the same time elsewhere (via it's website).  **It is strongly recommended that you create a second user account on your Hub dedicated to just this service.**
 
 ### From Marketplace
 
@@ -26,6 +30,8 @@ You can only be logged into the hub with the same user *once*; a subsequent logi
 
 Go to the integrations page in your configuration and click on new **Integration** -> **UltraSync**.
 
+**Note**: You can only be logged into the ZeroWire/UltraSync hub with the same user once; a subsequent login with the same user logs out the other. Since Home Assistant (HA) actively polls and maintains a login session to this Hub, it can prevent you from being able to log into at the same time elsewhere (via it's website). It is strongly recommended that you create a second user account on your Hub dedicated for just HA.
+
 ### Changing the Connection
 
 If your panel moves to a new address, or you change the user or PIN it logs in with, open the UltraSync integration, click the three dots and choose **Reconfigure**. Type in the new details, including the PIN. They are tested against your panel before they are saved.
@@ -33,6 +39,8 @@ If your panel moves to a new address, or you change the user or PIN it logs in w
 ### Options
 
 Click **Configure** on the UltraSync integration to change the **Update frequency (seconds)**: how often Home Assistant reads your panel. The default is 1 second; it can be set from 1 up to 86400 (one day).
+
+You can also turn on **Use the names stored on the panel** (off by default). Your sensors then show the names saved on your panel, such as `UltraSync Front Door` or `UltraSync Upstairs State`, instead of `UltraSync Zone1State` or `UltraSync Area1State`. Renaming a zone or area on the panel updates the name in Home Assistant. Zones and areas without a name on the panel show as `Sensor 2` or `Area 2 State`. Entity ids such as `sensor.ultrasync_zone1state` stay the same either way, so your automations and dashboards keep working.
 
 ### Sensor
 
