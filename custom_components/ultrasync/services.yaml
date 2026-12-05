@@ -18,6 +18,15 @@ medical:
 panic:
   description: Set Alarm to Panic Alarm
 
+reset:
+  description: Reset Leak Alarm
+
+open:
+  description: Open the NoWa valve
+
+close:
+  description: Close the NoWa valve
+
 bypass:
   description: Bypass a zone
   fields:

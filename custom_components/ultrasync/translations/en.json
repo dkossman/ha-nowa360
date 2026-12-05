@@ -79,6 +79,15 @@
             },
             "panic": {
                 "name": "Panic alarm"
+            },
+            "reset": {
+                "name": "Reset"
+            },
+            open": {
+                "name": "Open Valve"
+            },
+            "close": {
+                "name": "Close Valve"
             }
         },
         "switch": {
