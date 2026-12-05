@@ -1,6 +1,6 @@
 {
-    "name": "UltraSync",
+    "name": "Nowa360",
     "hacs": "0.24.0",
     "render_readme": true,
-    "homeassistant": "2024.11.0"
+    "homeassistant": "2026.12.0"
 }
