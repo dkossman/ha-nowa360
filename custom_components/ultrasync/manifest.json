@@ -1,12 +1,12 @@
 {
   "domain": "ultrasync",
-  "name": "UltraSync Alarm Panel",
+  "name": "NoWa 360 Panel",
   "iot_class": "local_polling",
   "version": "1.3.1",
-  "documentation": "https://github.com/caronc/ha-ultrasync",
-  "issue_tracker": "https://github.com/caronc/ha-ultrasync/issues",
+  "documentation": "https://github.com/dkossman/ha-nowa360",
+  "issue_tracker": "https://github.com/dkossman/ha-nowa360/issues",
   "requirements": ["ultrasync==1.0.7"],
-  "codeowners": ["@caronc"],
+  "codeowners": ["@dkossman"],
   "config_flow": true,
-  "categories": ["security_safety.alarm_systems"]
+  "categories": ["water.meters_leak_detection"]
 }
