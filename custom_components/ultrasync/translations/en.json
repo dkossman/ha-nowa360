@@ -83,7 +83,7 @@
             "reset": {
                 "name": "Reset"
             },
-            open": {
+            "open": {
                 "name": "Open Valve"
             },
             "close": {
